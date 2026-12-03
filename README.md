@@ -54,6 +54,7 @@ We group projects into random categories that have absolutely nothing to do with
 - [Peeonauts](https://peeonauts.com/) - Live from Space: Real-time monitoring of the International Space Station's urine, waste water, and clean water tank levels.
 - [ShipAhead](https://shipahe.ad) - Skip the setup and focus on what matters with a ready-to-ship Nuxt boilerplate built to help you ship ahead, save time, and launch your product faster
 - [BorderPrep](https://borderprep.com) - Get all the pre-arrival details you need - visas, entry cards, weather, and essentials - so you can travel stress-free
+- [Warship Workshop](https://antgames.ai/play/warship-workshop/) - 3D browser spaceship builder and space auto battler — design custom warships, choose tactics, and compete in ranked online fights; free to play in browser with no downloads or accounts required.
 
 ## 🦄 Unicorn Sightings
 
