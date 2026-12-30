@@ -59,6 +59,7 @@ We group projects into random categories that have absolutely nothing to do with
 
 - [ShowUpInAI](https://showupinai.com) - Your website isn’t showing up in ChatGPT? Fix it.
 - [seofordev](https://seofor.dev) - CLI-first SEO for indiehackers who want to rank from Day 1.
+- [Alook](https://alook.ai) - Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents.
 - [Envin](https://envin.turbostarter.dev) - Framework-agnostic, type-safe tool to validate and preview your environment variables - powered by your favorite schema validator.
 - [Biz2Buzz](https://biz2buzz.in) - Your E Visiting Card! Express who are you, what you have, why to reach you with easy QR and vCard download
 - [DecipherSEO](https://decipherseo.com) - Your SEO solution for Ecommerce, Create SEO Optimized Products from images.
