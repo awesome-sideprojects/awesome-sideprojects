@@ -98,6 +98,8 @@ We group projects into random categories that have absolutely nothing to do with
 - [10AppDeals](https://10appdeals.com) - 10 handpicked app deals every day.
 - [GetAndon](https://getandon.com) - A hackable desklamp that Claude / cursor can control through MCP. Ambiently lets you know what the agents are doing while you're alt tabbed or away from your desk.
 - [RunCue](https://runcue.fly.dev/launch) - Synced countdown timer with separate control, stage, and audience links plus private producer cues, for webinars, podcasts, and live-streamed events.
+- [Helfy](https://yelgoo.github.io/Helfy/plan.html) - Turn English or German notes into a day plan and export open appointments to a calendar file.
+- [TrapGuard](https://trapguard.pages.dev/studio) - Practice incident response with fictional cases, write your own drill and print a decision report.
 
 ---
 
